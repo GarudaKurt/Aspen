@@ -54,7 +54,7 @@ export function HelpCenter() {
       <section className="border-b border-[#dfe8e2] bg-[#eef6f1]">
         <div className="mx-auto max-w-[1180px] px-4 py-12 sm:px-8 sm:py-16 lg:px-12">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#c5714e]">Aspen Help Center</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#c5714e]">Ameliea Help Center</p>
             <h1 className="mt-3 text-3xl font-bold tracking-tight text-[#315447] sm:text-5xl">Hi, how can we help you?</h1>
             <p className="mt-4 max-w-xl text-sm leading-6 text-[#64746b] sm:text-base">
               Find clear answers about appointments, accounts, services, messages, and everything you need to book with confidence.
@@ -150,7 +150,7 @@ export function HelpCenter() {
                 <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-white text-[#3c6355] shadow-sm"><CircleHelp className="size-5" aria-hidden="true" /></span>
                 <div>
                   <h2 id="support-heading" className="text-xl font-bold text-[#315447]">Still need help?</h2>
-                  <p className="mt-2 max-w-xl text-sm leading-6 text-[#64746b]">Start with the area related to your question. A dedicated support-ticket form is not connected yet, so Aspen does not collect a message that cannot be delivered.</p>
+                  <p className="mt-2 max-w-xl text-sm leading-6 text-[#64746b]">Start with the area related to your question. A dedicated support-ticket form is not connected yet, so Ameliea does not collect a message that cannot be delivered.</p>
                 </div>
               </div>
               <div className="flex shrink-0 flex-wrap gap-2">

@@ -124,8 +124,8 @@ function createMarkerElement(
 
   element.type = "button";
   element.className = compact
-    ? "aspen-map-pin aspen-map-pin--compact"
-    : "aspen-map-pin";
+    ? "ameliea-map-pin ameliea-map-pin--compact"
+    : "ameliea-map-pin";
   element.title = isCluster
     ? `${count} nearby businesses`
     : business.businessName;
@@ -136,7 +136,7 @@ function createMarkerElement(
       : `View ${business.businessName} on the map`,
   );
   element.innerHTML = `
-    <span class="aspen-map-pin__glyph">
+    <span class="ameliea-map-pin__glyph">
       ${isCluster ? count : ""}
       <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${glyph}</svg>
     </span>
@@ -473,13 +473,13 @@ export function BusinessMap({
       }
     >
       <style>{`
-        .aspen-map-pin { display:grid; place-items:center; width:22px; height:22px; padding:0; border:1px solid #fff; border-radius:9999px 9999px 9999px 4px; background:#3c6355; color:#fff; cursor:pointer; transform:rotate(-45deg); box-shadow:0 2px 8px rgba(23,24,23,.28); transition:transform .18s ease, background-color .18s ease, box-shadow .18s ease; }
-        .aspen-map-pin__glyph { display:grid; place-items:center; width:14px; height:14px; transform:rotate(45deg); font-size:9px; font-weight:700; }
-        .aspen-map-pin--compact { width:22px; height:22px; border-width:1px; }
-        .aspen-map-pin--compact .aspen-map-pin__glyph { width:14px; height:14px; font-size:9px; }
-        .aspen-map-pin--compact .aspen-map-pin__glyph svg { width:12px; height:12px; }
-        .aspen-map-pin__glyph svg { width:12px; height:12px; }
-        .aspen-map-pin:hover, .aspen-map-pin:focus-visible { background:#315447; transform:rotate(-45deg) scale(1.12); box-shadow:0 4px 12px rgba(23,24,23,.35); outline:3px solid rgba(60,99,85,.28); outline-offset:2px; }
+        .ameliea-map-pin { display:grid; place-items:center; width:22px; height:22px; padding:0; border:1px solid #fff; border-radius:9999px 9999px 9999px 4px; background:#3c6355; color:#fff; cursor:pointer; transform:rotate(-45deg); box-shadow:0 2px 8px rgba(23,24,23,.28); transition:transform .18s ease, background-color .18s ease, box-shadow .18s ease; }
+        .ameliea-map-pin__glyph { display:grid; place-items:center; width:14px; height:14px; transform:rotate(45deg); font-size:9px; font-weight:700; }
+        .ameliea-map-pin--compact { width:22px; height:22px; border-width:1px; }
+        .ameliea-map-pin--compact .ameliea-map-pin__glyph { width:14px; height:14px; font-size:9px; }
+        .ameliea-map-pin--compact .ameliea-map-pin__glyph svg { width:12px; height:12px; }
+        .ameliea-map-pin__glyph svg { width:12px; height:12px; }
+        .ameliea-map-pin:hover, .ameliea-map-pin:focus-visible { background:#315447; transform:rotate(-45deg) scale(1.12); box-shadow:0 4px 12px rgba(23,24,23,.35); outline:3px solid rgba(60,99,85,.28); outline-offset:2px; }
         .maplibregl-popup-content-wrapper, .maplibregl-popup-tip { border:1px solid #dfe8e2; }
         .maplibregl-ctrl-group button { color:#3c6355; }
         .maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show) .maplibregl-ctrl-attrib-inner { display:none !important; }

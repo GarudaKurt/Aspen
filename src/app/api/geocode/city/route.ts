@@ -21,7 +21,7 @@ export async function GET(request: Request) {
     const response = await fetch(`${NOMINATIM_URL}?${params.toString()}`, {
       headers: {
         "Accept-Language": "en",
-        "User-Agent": "Aspen city selector/1.0 (https://github.com/GarudaKurt/Aspen)",
+        "User-Agent": "Ameliea city selector/1.0 (https://ameliea.com)",
       },
       next: { revalidate: 3600 },
     });

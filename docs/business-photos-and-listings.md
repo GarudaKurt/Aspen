@@ -20,12 +20,12 @@ Set these **server-only** variables locally and in the appropriate Vercel deploy
 R2_ACCESS_KEY_ID=<R2 access key>
 R2_SECRET_ACCESS_KEY=<R2 secret key>
 R2_ENDPOINT=https://<account-id>.r2.cloudflarestorage.com
-R2_BUCKET_NAME=aspen-dev-uploads
+R2_BUCKET_NAME=your-existing-media-bucket
 ```
 
 `R2_ACCOUNT_ID` remains a supported alternative to `R2_ENDPOINT`. Use the account S3 endpoint without a bucket path. The old public Cloudflare variable names (including the misspelled endpoint name) were renamed in the ignored local environment file without exposing their values. Make the same change in Vercel; `.env.local` is not uploaded to Vercel automatically.
 
-Keep this bucket private because it may also contain identity documents. Business gallery and service photos use access-checked, short-lived signed URLs. A public R2 domain / `R2_PUBLIC_URL` is **not required**. Public business images are validated by Aspen's server before R2 storage, so browser-to-R2 uploads are not used for them.
+Keep this bucket private because it may also contain identity documents. Business gallery and service photos use access-checked, short-lived signed URLs. A public R2 domain / `R2_PUBLIC_URL` is **not required**. Public business images are validated by Ameliea's server before R2 storage, so browser-to-R2 uploads are not used for them.
 
 Use an R2 token with Object Read & Write scoped to the configured bucket. See [Cloudflare's S3 SDK setup](https://developers.cloudflare.com/r2/examples/aws/aws-sdk-js-v3/). If old public-prefixed credentials were actually referenced by a deployed client bundle, rotate those credentials as well as renaming them.
 

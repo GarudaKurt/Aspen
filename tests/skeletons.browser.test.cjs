@@ -21,7 +21,7 @@ const esbuild = require(
 
 (async () => {
   const directory = fs.mkdtempSync(
-    path.join(os.tmpdir(), "aspen-skeleton-browser-"),
+    path.join(os.tmpdir(), "ameliea-skeleton-browser-"),
   );
   await esbuild.build({
     stdin: {

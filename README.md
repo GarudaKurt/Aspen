@@ -1,48 +1,29 @@
-# Aspen
+# Ameliea
 
-Aspen represents connection, community, and a living ecosystem. Like an Aspen grove, where individual trees are connected through a shared root system, Aspen brings pet owners, veterinary clinics, and pet-service businesses together through one connected platform. Each business can grow independently while becoming part of a larger ecosystem that makes discovery, care, and digital growth easier.
+Ameliea connects pet owners with veterinary clinics and pet-service businesses. The application uses **Ameliea** as its display name and **https://ameliea.com** as its public domain.
 
-- **Pet owners** find trusted pet services near them, compare listings, and contact or book.
-- **Pet businesses** get a digital storefront, appointment tools, promotions, and analytics.
-- **The platform** connects demand and supply and earns recurring subscription revenue.
+- **Pet owners** find trusted pet services near them, compare listings, and contact or book providers.
+- **Pet businesses** manage their listings, services, appointments, and customer conversations.
+- **The platform** connects customers and providers through a shared marketplace and subscription service.
 
 | | |
 |---|---|
+| **Full brand name** | Ameliea |
+| **UI display name** | Ameliea |
+| **Public domain** | ameliea.com |
 | **Business model** | Marketplace discovery + Subscription SaaS |
-| **Brand concept** | Aspen: a connected ecosystem where pet businesses grow and pet owners find care |
 | **Launch focus** | Veterinary clinics and animal hospitals, then the wider pet-service ecosystem |
-| **Status** | Planning, working toward Phase 1 (MVP) |
+| **Status** | Working toward Phase 1 (MVP) |
 
----
+## About Ameliea
 
-## About Aspen
-
-### Why Aspen?
-
-The name Aspen reflects the core idea behind this platform: many individual businesses connected as one ecosystem.
-
-An Aspen grove is a useful metaphor for the system because the trees may appear separate above the ground while being connected through a shared root network. This mirrors the platform architecture and business model: veterinary clinics, groomers, pet shops, trainers, boarding providers, and other pet-service businesses remain independent businesses, while Aspen provides the shared digital ecosystem that helps them become discoverable, manage their presence, and connect with pet owners.
-
-### The Aspen concept
-
-| Aspen meaning | How it relates to the platform |
-|---|---|
-| **Connection** | Connects pet owners with veterinary clinics and pet-service businesses. |
-| **Community** | Builds a growing network of businesses and customers around pet care. |
-| **Growth** | Businesses can start with a basic presence and grow through SaaS tools and subscriptions. |
-| **Shared ecosystem** | Each business operates independently while benefiting from the same marketplace network. |
-| **Trust and discovery** | Profiles, reviews, services, promotions, and verification help customers discover providers. |
-| **Scalability** | The ecosystem can expand from veterinary clinics to the wider pet-service industry. |
+Ameliea helps pet owners discover care and gives independent pet businesses a place to manage their digital presence. The existing paw-and-location symbol, green palette, layouts, and workflows remain part of the design.
 
 ### Brand vision
 
-Aspen is the digital ecosystem for pet care.
+> Ameliea connects pet owners with the care their pets need.
 
-The platform starts with veterinary clinics and animal hospitals, then grows into a broader network of pet-service providers. Aspen is designed to give pet owners one place to discover services while giving businesses the tools they need to build and manage their digital presence.
-
-### Brand idea in one line
-
-> Aspen connects the pet-care ecosystem so businesses can grow and pet owners can find the care they need.
+Use **Ameliea** in navigation, buttons, headings, emails, and other customer-facing copy. Use **Ameliea** for the full product name in documentation and publisher information. See [rebranding and deployment](docs/rebranding.md) for domain setup and preserved infrastructure identifiers.
 
 ---
 
@@ -795,12 +776,12 @@ docker compose --env-file .env.docker down
 
 #### Docker Hub
 
-Create a Docker Hub repository named `aspen`, then authenticate locally with a token (not a password):
+The commands below retain the existing `aspen` registry repository to match Jenkins, GitHub Actions, and Compose. This is a compatibility identifier, not the displayed brand. Rename it only together with those deployment settings. Authenticate locally with a token (not a password):
 
 ```bash
 docker login -u YOUR_DOCKERHUB_USERNAME
 docker build \
-  --build-arg NEXT_PUBLIC_SITE_URL=https://your-domain.example \
+  --build-arg NEXT_PUBLIC_SITE_URL=https://ameliea.com \
   --build-arg NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co \
   --build-arg NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_PUBLIC_KEY \
   -t YOUR_DOCKERHUB_USERNAME/aspen:latest \
@@ -821,13 +802,13 @@ The workflow publishes `latest` and an immutable commit-SHA tag. Use a Docker Hu
 On an Ubuntu Droplet with Docker installed, create a protected environment file and run the published image:
 
 ```bash
-mkdir -p ~/aspen && cd ~/aspen
+mkdir -p ~/ameliea && cd ~/ameliea
 cat > .env <<'EOF'
 SUPABASE_SERVICE_ROLE_KEY=replace-me
 EOF
 docker login -u YOUR_DOCKERHUB_USERNAME
 docker pull YOUR_DOCKERHUB_USERNAME/aspen:v0.1.0
-docker run -d --name aspen --restart unless-stopped \
+docker run -d --name ameliea --restart unless-stopped \
   --env-file .env \
   -p 3000:3000 \
   YOUR_DOCKERHUB_USERNAME/aspen:v0.1.0

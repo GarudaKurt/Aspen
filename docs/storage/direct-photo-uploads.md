@@ -5,15 +5,15 @@ Business galleries and service forms support multi-select, drag/drop, previews, 
 ## Required rollout steps
 
 1. Apply `supabase/migrations/0030_direct_photo_uploads.sql` after migrations through 0029. It updates the existing media metadata/photo functions, adds upload identity/expiry/order fields, and creates a private `photo_upload_quotas` counter table. It preserves existing image references and does not grant providers publication or admin privileges.
-2. Create a **separate private R2 bucket**, for example `aspen-dev-uploads-staging`. Leave both its `r2.dev` public URL and custom public domains disabled. Never use the publicly served business-photo bucket for staging.
+2. Create a **separate private R2 bucket**, for example `your-private-staging-bucket`. Leave both its `r2.dev` public URL and custom public domains disabled. Never use the publicly served business-photo bucket for staging.
 3. Give the existing server-side R2 API token object read/write access to both the final and staging buckets. Keep credentials on the server; no new credentials belong in `NEXT_PUBLIC_*` variables.
-4. Set `R2_UPLOAD_BUCKET_NAME=aspen-dev-uploads-staging` in local/server/Vercel environment settings. Keep `R2_BUCKET_NAME` pointing at the existing final bucket. A missing or identical staging bucket fails closed.
+4. Set `R2_UPLOAD_BUCKET_NAME=your-private-staging-bucket` in local/server/Vercel environment settings. Keep `R2_BUCKET_NAME` pointing at the existing final bucket. A missing or identical staging bucket fails closed.
 5. Set this CORS policy on the **staging** bucket, adjusting origins to actual deployments. Do not include arbitrary preview origins or a wildcard:
 
 ```json
 [
   {
-    "AllowedOrigins": ["https://aspen-sepia.vercel.app", "http://localhost:3000"],
+    "AllowedOrigins": ["https://ameliea.com", "http://localhost:3000"],
     "AllowedMethods": ["PUT"],
     "AllowedHeaders": ["Content-Type"],
     "ExposeHeaders": ["ETag"],

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
@@ -299,8 +299,8 @@ export function AppointmentPage({
               Back
             </button>
             <Link href="/" className="inline-flex items-center gap-2 text-base font-medium tracking-wide">
-              <AspenLogo size={28} decorative />
-              <span>Aspen</span>
+              <AmelieaLogo size={28} decorative />
+              <span>Ameliea</span>
             </Link>
           </header>
           <div className="py-8 sm:py-10">

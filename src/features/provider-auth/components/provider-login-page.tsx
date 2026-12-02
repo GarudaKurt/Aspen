@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { AuthForm } from "@/features/auth/components/auth-form";
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 
 export function ProviderLoginPage() {
   const router = useRouter();
@@ -12,7 +12,7 @@ export function ProviderLoginPage() {
       <div className="mx-auto w-full max-w-md">
         <section className="rounded-2xl border border-[#dfe8e2] bg-white p-5 shadow-sm sm:p-8">
           <div className="mb-6 flex justify-center">
-            <AspenLogo size={52} className="size-[52px]" />
+            <AmelieaLogo size={52} className="size-[52px]" />
           </div>
           <h1 className="text-3xl font-bold">Let&apos;s sign you in.</h1>
           <p className="mt-2 mb-6 text-sm text-[#69736d]">Welcome back.</p>

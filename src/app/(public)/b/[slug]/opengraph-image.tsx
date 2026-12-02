@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Aspen business profile";
+export const alt = "Ameliea business profile";
 export const size = {
   width: 1200,
   height: 630,
@@ -32,7 +32,7 @@ export default async function OpenGraphImage({
           width: "100%",
         }}
       >
-        <div style={{ fontSize: 28, marginBottom: 24 }}>Aspen</div>
+        <div style={{ fontSize: 28, marginBottom: 24 }}>Ameliea</div>
         <div style={{ fontSize: 64, fontWeight: 700 }}>{businessName}</div>
         <div style={{ color: "#66736d", fontSize: 30, marginTop: 20 }}>
           Pet services and appointments
