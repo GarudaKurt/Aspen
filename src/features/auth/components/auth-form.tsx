@@ -174,7 +174,7 @@ export function AuthForm({
             title: "Signed in successfully",
             description: rememberMe
               ? "You chose to stay connected on this device."
-              : "Your Aspen session is now active.",
+              : "Your Ameliea session is now active.",
             variant: "success",
           });
         }
@@ -200,7 +200,7 @@ export function AuthForm({
           } else {
             toast({
               title: "Account created",
-              description: "Your Aspen session is now active.",
+              description: "Your Ameliea session is now active.",
               variant: "success",
             });
           }
@@ -483,7 +483,7 @@ export function AuthForm({
 
       {mode === "login" && (
         <p className="mt-5 text-center text-sm text-[#6e7872]">
-          New to Aspen?{" "}
+          New to Ameliea?{" "}
           {onCreateAccount ? (
             <button type="button" onClick={onCreateAccount} className="font-semibold text-[#3c6355] hover:underline">
               Create an account

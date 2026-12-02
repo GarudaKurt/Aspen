@@ -2,7 +2,7 @@
 
 import { loadLocationOptions, useLocationOptions } from "@/features/business-profile/store/location-options";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
@@ -308,8 +308,8 @@ export function ListingPage({
             Back
           </Link>
           <Link href="/" className="inline-flex items-center gap-2 text-base font-medium tracking-wide">
-            <AspenLogo size={28} decorative />
-            <span>Aspen</span>
+            <AmelieaLogo size={28} decorative />
+            <span>Ameliea</span>
           </Link>
         </header>
 
@@ -625,7 +625,7 @@ function OnboardingAccessCard({
         <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-[#c5714e]">One account, two ways to grow</p>
         <h2 className="mt-2 text-xl font-bold text-[#315447] sm:text-2xl">Create your provider account first</h2>
         <p className="mt-3 text-sm leading-6 text-[#69736d]">
-          Sign in or create an Aspen account before entering your business details. Your account lets you save this application, upload private documents securely, and manage your business after approval.
+          Sign in or create an Ameliea account before entering your business details. Your account lets you save this application, upload private documents securely, and manage your business after approval.
         </p>
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
           <Button type="button" onClick={onCreateAccount} className="min-h-11 bg-[#3c6355] text-white hover:bg-[#2f5044]">

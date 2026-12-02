@@ -1,6 +1,6 @@
 "use client";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Menu } from "lucide-react";
@@ -48,8 +48,8 @@ function MobileDashboardHeader() {
         <Menu className="size-4" aria-hidden="true" />
       </Button>
       <Link href="/" className="inline-flex items-center gap-2 rounded-md text-lg font-semibold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3c6355]">
-        <AspenLogo size={30} decorative />
-        Aspen
+        <AmelieaLogo size={30} decorative />
+        Ameliea
       </Link>
     </header>
   );

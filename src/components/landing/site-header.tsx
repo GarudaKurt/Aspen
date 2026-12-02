@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import { AuthDialog } from "@/features/auth/components/auth-dialog";
 import { CreateAccountDialog } from "@/features/auth/components/create-account-dialog";
 import { Button } from "@/components/ui/button";
@@ -42,7 +42,7 @@ function toHeaderUser(user: {
     (typeof metadata.name === "string" && metadata.name) ||
     (typeof metadata.display_name === "string" && metadata.display_name) ||
     email.split("@")[0] ||
-    "Aspen customer";
+    "Ameliea customer";
   const avatarUrl =
     (typeof metadata.avatar_url === "string" && metadata.avatar_url) ||
     (typeof metadata.picture === "string" && metadata.picture) ||
@@ -188,8 +188,8 @@ export function SiteHeader() {
             onClick={closeMenus}
             className="flex shrink-0 items-center gap-2 rounded-md text-lg font-bold tracking-tight text-[#111111] outline-none transition-colors hover:text-[#3c6355] focus-visible:ring-2 focus-visible:ring-[#3c6355]/40 sm:text-xl"
           >
-            <AspenLogo size={40} decorative className="size-9 sm:size-10" />
-            <span>Aspen</span>
+            <AmelieaLogo size={40} decorative className="size-9 sm:size-10" />
+            <span>Ameliea</span>
           </Link>
 
           {isHomePage ? (
@@ -256,8 +256,8 @@ export function SiteHeader() {
         <SheetContent
           title={
             <span className="flex items-center gap-2">
-              <AspenLogo size={32} decorative className="size-8" />
-              <span>Aspen</span>
+              <AmelieaLogo size={32} decorative className="size-8" />
+              <span>Ameliea</span>
             </span>
           }
           onClose={() => setMobileOpen(false)}
@@ -318,7 +318,7 @@ export function SiteHeader() {
 
             <div className="mt-auto rounded-xl bg-[#eaf0ed] p-4">
               <p className="text-sm font-semibold text-[#3c6355]">
-                {showSignedIn && user ? `Welcome, ${user.displayName}` : "New to Aspen?"}
+                {showSignedIn && user ? `Welcome, ${user.displayName}` : "New to Ameliea?"}
               </p>
               <p className="mt-1 text-xs text-[#587267]">
                 {showSignedIn ? "Your account and saved businesses are one tap away." : "Find trusted pet services near you."}

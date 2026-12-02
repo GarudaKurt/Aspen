@@ -13,7 +13,7 @@ function toProfileUser(current: Awaited<ReturnType<typeof requireUser>>): Header
     (typeof metadata.full_name === "string" && metadata.full_name) ||
     (typeof metadata.name === "string" && metadata.name) ||
     email.split("@")[0] ||
-    "Aspen customer";
+    "Ameliea customer";
 
   return {
     id: current.user.id,

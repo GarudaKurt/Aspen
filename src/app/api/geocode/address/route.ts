@@ -17,7 +17,7 @@ export async function GET(request: Request) {
     const response = await fetch(url, {
       headers: {
         Accept: "application/json",
-        "User-Agent": "Aspen local business registration address lookup",
+        "User-Agent": "Ameliea local business registration address lookup",
       },
       next: { revalidate: 3600 },
     });

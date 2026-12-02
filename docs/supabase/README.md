@@ -2,7 +2,7 @@
 
 This folder documents the Phase 1 authentication foundation. Credentials and
 OAuth identities remain managed by Supabase Auth. The application stores only
-the profile record and role data needed by Aspen in `public.profiles`.
+the profile record and role data needed by Ameliea in `public.profiles`.
 
 ## Required environment variables
 
@@ -116,7 +116,7 @@ appropriate:
 
 ```dotenv
 R2_ACCOUNT_ID=your-cloudflare-account-id
-R2_BUCKET_NAME=aspen-media
+R2_BUCKET_NAME=your-existing-media-bucket
 R2_ACCESS_KEY_ID=server-only-access-key
 R2_SECRET_ACCESS_KEY=server-only-secret-key
 # Optional. Use a custom R2 domain for published images.
@@ -131,7 +131,7 @@ the Supabase metadata row active.
 
 ### R2 bucket setup
 
-1. In Cloudflare Dashboard → R2, create a bucket such as `aspen-media`.
+1. In Cloudflare Dashboard → R2, create a bucket such as `your-existing-media-bucket`.
 2. Create an R2 API token with Object Read & Write access limited to this
    bucket. Store the access key ID and secret in the deployment secret store.
 3. Copy the Cloudflare account ID into `R2_ACCOUNT_ID`.

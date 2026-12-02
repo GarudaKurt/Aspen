@@ -64,7 +64,7 @@ const add = (body, sender_id, client_id) => {
 };
 (async () => {
   const directory = fs.mkdtempSync(
-    path.join(os.tmpdir(), "aspen-chat-browser-"),
+    path.join(os.tmpdir(), "ameliea-chat-browser-"),
   );
   const controls = `import React from 'react';
     const router={replace(url){history.replaceState(null,'',url)},push(url){history.pushState(null,'',url)}};

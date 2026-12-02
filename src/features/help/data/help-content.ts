@@ -58,13 +58,13 @@ export const helpTopics: HelpTopic[] = [
 export const helpQuestions: HelpQuestion[] = [
   {
     category: "Getting started",
-    question: "How do I get started with Aspen?",
+    question: "How do I get started with Ameliea?",
     answer: "Browse businesses from the landing page, choose a service provider, and open their profile to review services, location, pricing, and availability. You can save businesses to My Wishlist or request an appointment when you are ready.",
   },
   {
     category: "Bookings",
     question: "How do I request an appointment?",
-    answer: "Open a business profile and select Request Appointment. Choose a service, date and time, then provide the requested pet and contact details. If you are not signed in, Aspen will ask you to sign in or create an account before the request can be submitted.",
+    answer: "Open a business profile and select Request Appointment. Choose a service, date and time, then provide the requested pet and contact details. If you are not signed in, Ameliea will ask you to sign in or create an account before the request can be submitted.",
   },
   {
     category: "Bookings",
@@ -83,18 +83,18 @@ export const helpQuestions: HelpQuestion[] = [
   },
   {
     category: "Account",
-    question: "Which sign-in methods does Aspen support?",
-    answer: "Aspen currently supports email and password accounts and Google sign-in. Apple sign-in is not currently available. Email accounts may need to be verified before protected areas such as bookings can be used.",
+    question: "Which sign-in methods does Ameliea support?",
+    answer: "Ameliea currently supports email and password accounts and Google sign-in. Apple sign-in is not currently available. Email accounts may need to be verified before protected areas such as bookings can be used.",
   },
   {
     category: "Account",
     question: "I did not receive my verification email. What should I do?",
-    answer: "Check your spam or promotions folders, confirm that the address is correct, and wait a few minutes before trying again. Repeated requests can be limited by the email provider. If the message still does not arrive, use the configured support contact for the Aspen project rather than creating repeated sign-up attempts.",
+    answer: "Check your spam or promotions folders, confirm that the address is correct, and wait a few minutes before trying again. Repeated requests can be limited by the email provider. If the message still does not arrive, use the configured support contact for the Ameliea project rather than creating repeated sign-up attempts.",
   },
   {
     category: "Account",
     question: "How do I change my account details or reset my password?",
-    answer: "Open My Profile to update the display name used by your account. For email/password accounts, use the Forgot password flow on the login screen to request a reset link. Google account details are managed by Google and the profile information Aspen receives.",
+    answer: "Open My Profile to update the display name used by your account. For email/password accounts, use the Forgot password flow on the login screen to request a reset link. Google account details are managed by Google and the profile information Ameliea receives.",
   },
   {
     category: "Finding services",

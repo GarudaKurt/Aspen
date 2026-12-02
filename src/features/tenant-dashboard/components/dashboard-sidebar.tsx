@@ -1,6 +1,6 @@
 "use client";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -133,13 +133,13 @@ export function DashboardSidebar({ businessName, onSignOut }: { businessName: st
         >
           <Link
             href="/"
-            aria-label="Aspen homepage"
-            title={open ? undefined : "Aspen homepage"}
+            aria-label="Ameliea homepage"
+            title={open ? undefined : "Ameliea homepage"}
             onClick={() => { if (window.innerWidth < 1024) setOpen(false); }}
             className="inline-flex min-w-0 items-center gap-2 rounded-md text-lg font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3c6355]"
           >
-            <AspenLogo size={32} decorative className="shrink-0" />
-            {open && <span>Aspen</span>}
+            <AmelieaLogo size={32} decorative className="shrink-0" />
+            {open && <span>Ameliea</span>}
           </Link>
           {open && (
             <button
@@ -197,7 +197,7 @@ export function DashboardSidebar({ businessName, onSignOut }: { businessName: st
               <DropdownMenuSeparator className="my-1 h-px bg-slate-100" />
               <DropdownMenuLinkItem render={<Link href="/" />}>
                 <Home className="size-4 text-[#3c6355]" aria-hidden="true" />
-                Aspen homepage
+                Ameliea homepage
               </DropdownMenuLinkItem>
               <DropdownMenuItem onClick={onSignOut} label="Sign out" className="text-[#8d5d4c] data-highlighted:bg-[#fff4ef]">
                 <LogOut className="size-4" aria-hidden="true" />
