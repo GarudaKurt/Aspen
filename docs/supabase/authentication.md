@@ -1,17 +1,17 @@
-# Aspen Supabase authentication guide
+# Ameliea Supabase authentication guide
 
 This guide covers the Phase 1 email/password, Google OAuth, and Apple OAuth
-configuration for Aspen. It is intentionally separate from the repository's
+configuration for Ameliea. It is intentionally separate from the repository's
 existing README files.
 
 ## 1. Authentication data model
 
 Supabase Auth owns `auth.users` and the provider identities linked to each
-user. Aspen must not create a second password or OAuth-user table. Email
+user. Ameliea must not create a second password or OAuth-user table. Email
 passwords, confirmation state, reset tokens, and OAuth identities remain in
 Supabase Auth.
 
-Aspen's `public.profiles` table is application metadata only. The migration
+Ameliea's `public.profiles` table is application metadata only. The migration
 `supabase/migrations/0002_profiles_and_auth.sql` creates one profile per Auth
 user, assigns the safe default role `customer`, and creates the profile from
 the `auth.users` insert trigger. Roles are the database enum values
@@ -33,7 +33,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-publishable-or-anon-key
 ```
 
 For production, set `NEXT_PUBLIC_SITE_URL` to the deployed origin, for
-example `https://app.example.com`, and use the production Supabase project
+example `https://ameliea.com`, and use the production Supabase project
 values. The public URL and publishable/anon key are safe to expose to the
 browser, subject to Supabase RLS. Never expose a service-role key in a
 `NEXT_PUBLIC_*` variable or client component. If server administration is
@@ -46,7 +46,7 @@ In Supabase Dashboard → Authentication → URL Configuration:
 
 - Set Site URL to the normal production origin.
 - Add `http://localhost:3000/callback` for local OAuth and email flows.
-- Add `https://app.example.com/callback` for the production origin.
+- Add `https://ameliea.com/callback` for the production origin.
 - Add any separately deployed preview callback URLs only when they are
   required and controlled.
 
@@ -110,12 +110,12 @@ expired verification links return to login with a clear error message.
    https://vjifcnvrmnyqyvuirdns.supabase.co/auth/v1/callback
    ```
 
-   This is the Supabase provider callback, not the Aspen `/callback` route.
+   This is the Supabase provider callback, not the Ameliea `/callback` route.
 5. Copy the Google Client ID and Client Secret into Supabase Dashboard →
    Authentication → Providers → Google and enable the provider.
 
 The browser calls `signInWithOAuth` with the provider and an `options.redirectTo`
-set to the allowed Aspen callback URL. Supabase performs the provider exchange
+set to the allowed Ameliea callback URL. Supabase performs the provider exchange
 and returns the user to that callback.
 
 ## 6. Apple OAuth
@@ -240,7 +240,7 @@ project; do not expose or commit the Client Secret.
 
 - **Redirect URI mismatch:** provider consoles must contain the hosted
   Supabase `/auth/v1/callback`; Supabase URL Configuration must contain the
-  Aspen `/callback` URL.
+  Ameliea `/callback` URL.
 - **OAuth button reports missing configuration:** check the three public env
   variables and restart Next.js after changing `.env.local`.
 - **User signs in but dashboard redirects:** run the migration and confirm the

@@ -49,13 +49,13 @@ const activityLinks: AccountLink[] = [
 ];
 
 export function getNameParts(name: string, email = "") {
-  const source = name.trim() || email.split("@")[0] || "Aspen customer";
+  const source = name.trim() || email.split("@")[0] || "Ameliea customer";
   const parts = source
     .split(/\s+/)
     .filter(Boolean)
     .map((part) => part.trim())
     .filter(Boolean);
-  const firstName = parts[0] || "Aspen";
+  const firstName = parts[0] || "Ameliea";
   const lastName = parts.length > 1 ? parts[parts.length - 1] : "";
 
   return {

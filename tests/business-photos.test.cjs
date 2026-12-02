@@ -47,7 +47,7 @@ function request(action = 'add', file = png, extra = {}) {
   const form = new FormData(); form.set('businessId', bid); form.set('action', action);
   if (!['add','add_cover'].includes(action)) form.set('photoId', photoId);
   if (file) form.set('file', file);
-  return new Request('https://aspen.test/api/business-photos', { method: 'POST', body: form, headers: { origin: 'https://aspen.test', ...extra } });
+  return new Request('https://ameliea.test/api/business-photos', { method: 'POST', body: form, headers: { origin: 'https://ameliea.test', ...extra } });
 }
 
 function routeFixture({ authorized = true, photos = [], rpcError = null, validationError = null, recentUploadCount = 0 } = {}) {
@@ -80,7 +80,7 @@ function routeFixture({ authorized = true, photos = [], rpcError = null, validat
 
 function serviceRequest(file = png, extra = {}) {
   const form = new FormData(); form.set('serviceId', serviceId); if (file) form.set('file', file);
-  return new Request('https://aspen.test/api/service-photos', { method: 'POST', body: form, headers: { origin: 'https://aspen.test', ...extra } });
+  return new Request('https://ameliea.test/api/service-photos', { method: 'POST', body: form, headers: { origin: 'https://ameliea.test', ...extra } });
 }
 
 function serviceRouteFixture({ authorized = true, storageError = null, metadataError = null, countError = null, actualValidation = false } = {}) {
@@ -342,7 +342,7 @@ test('image endpoint refuses private documents and missing photos', async () => 
     '@/lib/supabase/server-client': { createSupabasePublicClient: async () => database({ media_assets: [{ id: photoId, category: 'identity_document', status: 'active', visibility: 'private' }] }) },
     '@/lib/r2/client': { createR2DownloadUrl: async () => { signed = true; return 'https://r2.test'; } },
   });
-  assert.equal((await GET(new Request('https://aspen.test'), { params: Promise.resolve({ id: photoId }) })).status, 404);
+  assert.equal((await GET(new Request('https://ameliea.test'), { params: Promise.resolve({ id: photoId }) })).status, 404);
   assert.equal(signed, false);
 });
 
@@ -357,7 +357,7 @@ test('image endpoint resolves WebP objects uploaded before the metadata-key migr
       createR2DownloadUrl: async (key) => `https://r2.test/${key}`,
     },
   });
-  const response = await GET(new Request('https://aspen.test'), { params: Promise.resolve({ id: photoId }) });
+  const response = await GET(new Request('https://ameliea.test'), { params: Promise.resolve({ id: photoId }) });
   assert.equal(response.status, 307);
   assert.equal(response.headers.get('location'), 'https://r2.test/businesses/example/business_gallery/legacy-photo.webp');
   assert.deepEqual(heads, ['businesses/example/business_gallery/legacy-photo', 'businesses/example/business_gallery/legacy-photo.webp']);
@@ -423,7 +423,7 @@ test('only anonymously visible raster assets get reusable redirects', async () =
     },
     "@/lib/r2/client": { createR2DownloadUrl: async (_key, _ttl, policy) => { signedPolicy = policy; return "https://r2.test/photo"; } },
   });
-  const get = (headers) => route.GET(new Request("https://aspen.test", { headers }), { params: Promise.resolve({ id: photoId }) });
+  const get = (headers) => route.GET(new Request("https://ameliea.test", { headers }), { params: Promise.resolve({ id: photoId }) });
   assert.equal((await get()).status, 404);
   assert.equal((await get({ cookie: "session=owner" })).headers.get("cache-control"), "private, no-store");
   assert.equal(signedPolicy, "private, no-store");

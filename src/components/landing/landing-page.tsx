@@ -126,7 +126,7 @@ export function LandingPage({ businesses, error }: { businesses: BusinessCardPro
         className="sr-only"
         aria-label="List your business"
       >
-        <span>List your pet-service business on Aspen.</span>
+        <span>List your pet-service business on Ameliea.</span>
       </section>
     </main>
   );

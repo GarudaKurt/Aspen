@@ -48,7 +48,7 @@ export function CustomerProfilePage({ user }: { user: HeaderUser }) {
     <main className="min-h-screen bg-[#fafcfb] text-[#171817]">
       <div className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-8 sm:py-12">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#c5714e]">Your Aspen account</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#c5714e]">Your Ameliea account</p>
           <h1 className="mt-2 text-3xl font-bold text-[#3c6355] sm:text-4xl">My Profile</h1>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-[#777b78] sm:text-base">
             Manage the details you use when booking trusted pet services.
@@ -105,7 +105,7 @@ export function CustomerProfilePage({ user }: { user: HeaderUser }) {
                 <div>
                   <h2 className="font-semibold text-[#242524]">Account settings</h2>
                   <p className="mt-1 text-sm leading-6 text-[#777b78]">
-                    Update your password using Aspen&apos;s secure Supabase recovery flow.
+                    Update your password using Ameliea&apos;s secure Supabase recovery flow.
                   </p>
                 </div>
               </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import {
   Dialog,
   DialogClose,
@@ -53,7 +53,7 @@ export function AuthDialog({
       >
         <DialogClose onClick={() => onOpenChange(false)} />
         <DialogHeader className={compact ? "mb-1" : undefined}>
-          <AspenLogo size={compact ? 40 : 56} className={compact ? "size-10" : "size-14"} />
+          <AmelieaLogo size={compact ? 40 : 56} className={compact ? "size-10" : "size-14"} />
         </DialogHeader>
         <AuthForm
           mode={mode}

@@ -1,20 +1,21 @@
 import Image from "next/image";
+import { BRAND } from "@/lib/brand";
 
-type AspenLogoProps = {
+type AmelieaLogoProps = {
   size?: number;
   className?: string;
   decorative?: boolean;
 };
 
-export function AspenLogo({
+export function AmelieaLogo({
   size = 60,
   className,
   decorative = false,
-}: AspenLogoProps) {
+}: AmelieaLogoProps) {
   return (
     <Image
       src="/img/logo/logo.png?v=transparent"
-      alt={decorative ? "" : "Aspen"}
+      alt={decorative ? "" : BRAND.displayName}
       width={size}
       height={size}
       aria-hidden={decorative ? true : undefined}

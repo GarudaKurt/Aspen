@@ -96,7 +96,7 @@ function fixture({ authorized = true, own = true, lostCommitResponse = false, qu
     '@/lib/supabase/server-client': { createSupabaseServerClient:async()=>supabase },
     '@/features/business-photos/server': { businessPhotos: async () => [...rows.values()].filter(r=>r.status==='active').map(r=>({id:r.id,name:'photo.png',isCover:false,url:`/api/business-photos/${r.id}`})) },
   });
-  const post=(body,origin='https://aspen.test')=>route.POST(new Request('https://aspen.test/api/photo-uploads',{method:'POST',headers:{'Content-Type':'application/json',origin},body:JSON.stringify(body)}));
+  const post=(body,origin='https://ameliea.test')=>route.POST(new Request('https://ameliea.test/api/photo-uploads',{method:'POST',headers:{'Content-Type':'application/json',origin},body:JSON.stringify(body)}));
   const init=(bytes, options={})=>post({operation:'init',uploadId:uid(4),kind:'service',targetId:serviceId,action:'add',name:'photo.png',type:'image/png',size:bytes.length,sha256:digest(bytes),...options});
   return { post,init,rows,final,staging,events,get writes(){return writes;},get commits(){return commits;} };
 }

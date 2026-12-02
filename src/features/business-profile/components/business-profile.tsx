@@ -1,6 +1,6 @@
 "use client";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 import { SiteHeader } from "@/components/landing/site-header";
 import { BusinessMap } from "@/components/landing/business-map";
 import { cityCoordinates } from "@/components/landing/philippine-locations";
@@ -200,8 +200,8 @@ export function BusinessProfile({
               href="/"
               className="ml-auto inline-flex items-center gap-2 text-base font-medium tracking-wide"
             >
-              <AspenLogo size={28} decorative />
-              <span>Aspen</span>
+              <AmelieaLogo size={28} decorative />
+              <span>Ameliea</span>
             </Link>
           )}
         </header>

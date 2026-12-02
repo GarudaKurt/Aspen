@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-import { AspenLogo } from "@/components/brand/aspen-logo";
+import { AmelieaLogo } from "@/components/brand/ameliea-logo";
 
 export function AuthShell({
   eyebrow,
@@ -21,8 +21,8 @@ export function AuthShell({
           href="/"
           className="inline-flex items-center gap-2 rounded-md text-xl font-bold tracking-tight text-[#111111] outline-none focus-visible:ring-2 focus-visible:ring-[#3c6355]/40"
         >
-          <AspenLogo size={44} decorative className="size-11" />
-          Aspen
+          <AmelieaLogo size={44} decorative className="size-11" />
+          Ameliea
         </Link>
         <section className="mt-8 w-full rounded-2xl border border-[#dfe8e2] bg-white p-5 shadow-sm sm:mt-10 sm:p-8">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#c5714e]">
@@ -33,7 +33,7 @@ export function AuthShell({
           <div className="mt-6">{children}</div>
         </section>
         <p className="mt-6 text-center text-xs text-[#7d8781]">
-          Aspen helps pet owners find trusted services near them.
+          Ameliea helps pet owners find trusted services near them.
         </p>
       </div>
     </main>
