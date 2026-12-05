@@ -77,6 +77,7 @@ const read = (file) => fs.readFileSync(`supabase/migrations/${file}`, "utf8");
       businesses.push(business);
     }
     await require("./tenant-billing-checks.cjs")({ db, as, businesses, uid, read });
+    await require("./billing-hold-checks.cjs")({ db, as, businesses, uid, read });
     const start = async (slug) =>
       (await db.query("select start_business_chat($1) as id", [slug])).rows[0]
         .id;

@@ -116,9 +116,13 @@ export function CurrentPlanCard({
               </ul>
             </details>
           )}
-          {state.reminder && (
+          {state.reminder && !overview && (
             <p className="rounded-lg bg-slate-50 p-3 text-sm">
-              {state.reminder}
+              {paymentFailed
+                ? "Payment verification status is unavailable. Please try again."
+                : submitted && payment?.status === "pending"
+                  ? `Your proof of payment is awaiting review.${state.suspended ? " Your account remains on hold until the invoice is fully settled and verified." : ""} No additional receipt is needed while verification is pending.`
+                  : state.reminder}
             </p>
           )}
           {state.suspended && (
